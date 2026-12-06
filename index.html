@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitUniverse — learn Git on a graph</title>
+    <meta
+      name="description"
+      content="Learn Git through interactive visual experiments: commits, branches, merges, rebases, resets and the reflog. Open source."
+    />
+    <meta property="og:title" content="GitUniverse" />
+    <meta property="og:description" content="Learn Git by doing, on a commit graph you can see." />
+    <meta property="og:image" content="social-card.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div>
+        <h1 data-i18n="title">GitUniverse</h1>
+        <p class="tagline" data-i18n="tagline"></p>
+      </div>
+      <button id="lang" type="button" class="lang" data-i18n="langSwitch" data-i18n-attr="aria-label:langLabel"></button>
+    </header>
+    <p class="notice" role="note" data-i18n="notice"></p>
+
+    <main id="main" class="lab">
+      <section class="card" aria-labelledby="s-graph">
+        <h2 id="s-graph" data-i18n="graph"></h2>
+        <p class="help" data-i18n="graphHelp"></p>
+        <svg id="graph" role="img" aria-label="Commit graph" data-i18n-attr="aria-label:graph"></svg>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <pre id="result" class="output" aria-live="polite"></pre>
+        <div class="actions"><button id="restart" type="button" data-i18n="restart"></button></div>
+      </section>
+
+      <div class="side">
+        <section class="card" aria-labelledby="s-actions">
+          <h2 id="s-actions" data-i18n="lesson"></h2>
+          <div class="row">
+            <label><span data-i18n="message"></span> <input id="message" type="text" value="add change" /></label>
+          </div>
+          <div class="row">
+            <label><span data-i18n="content"></span> <input id="content" type="text" /></label>
+          </div>
+          <div class="actions"><button id="commit-go" type="button" class="primary" data-i18n="commit"></button></div>
+          <div class="row">
+            <label><span data-i18n="newBranch"></span> <input id="branch-name" type="text" value="feature" /></label>
+            <button id="branch-go" type="button" data-i18n="newBranch"></button>
+          </div>
+          <div class="row">
+            <select id="branch" aria-label="Branch"></select>
+            <button id="switch-go" type="button" data-i18n="switchTo"></button>
+          </div>
+          <div class="row">
+            <select id="merge-from" aria-label="Branch to merge"></select>
+            <button id="merge-go" type="button" data-i18n="merge"></button>
+          </div>
+          <div class="row">
+            <select id="rebase-onto" aria-label="Branch to rebase onto"></select>
+            <button id="rebase-go" type="button" data-i18n="rebase"></button>
+          </div>
+          <div class="row">
+            <select id="reset-to" aria-label="Commit to reset to"></select>
+            <button id="reset-go" type="button" data-i18n="reset"></button>
+          </div>
+          <div class="row">
+            <select id="revert-id" aria-label="Commit to revert"></select>
+            <button id="revert-go" type="button" data-i18n="revert"></button>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="s-reflog">
+          <h2 id="s-reflog" data-i18n="reflog"></h2>
+          <ol id="reflog" class="reflog"></ol>
+        </section>
+      </div>
+    </main>
+
+    <dialog id="onboard" aria-labelledby="onboard-title">
+      <h2 id="onboard-title" data-i18n="onboardTitle"></h2>
+      <p data-i18n="onboardBody"></p>
+      <form method="dialog"><button type="submit" class="primary" data-i18n="onboardClose"></button></form>
+    </dialog>
+
+    <footer class="foot">
+      <p>MIT · <a href="https://github.com/evo-dev-solutions/git-universe">GitHub</a> · Evo Dev Solutions</p>
+    </footer>
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
