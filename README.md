@@ -9,7 +9,7 @@
 
 > A teaching model of Git in the browser. It is not a real repository: nothing is sent to a server or saved.
 
-Live demo: <https://evo-dev-solutions.netlify.app/git-universe/> (English by default, French via the **FR** button or `?lang=fr`).
+Live demo: <https://evo-dev-solutions.github.io/git-universe/> (English by default, French via the **FR** button or `?lang=fr`).
 
 ![GitUniverse in English](docs/screenshots/desktop.png)
 

@@ -8,11 +8,11 @@ GitUniverse: learn Git by doing, on a commit graph you can see. Commit, branch, 
 
 ## Short post (English)
 
-I built GitUniverse, an open-source page that teaches Git on a live commit graph. Commit, branch, merge (with conflict markers), rebase and reset, and watch the graph change at each step. Live: https://evo-dev-solutions.netlify.app/git-universe/ Code: https://github.com/evo-dev-solutions/git-universe
+I built GitUniverse, an open-source page that teaches Git on a live commit graph. Commit, branch, merge (with conflict markers), rebase and reset, and watch the graph change at each step. Live: https://evo-dev-solutions.github.io/git-universe/ Code: https://github.com/evo-dev-solutions/git-universe
 
 ## Short post (French)
 
-J'ai publié GitUniverse, une page open source qui enseigne Git sur un graphe de commits vivant : commit, branche, fusion (avec marqueurs de conflit), rebase et reset, et on voit le graphe bouger à chaque étape. En ligne : https://evo-dev-solutions.netlify.app/git-universe/ Code : https://github.com/evo-dev-solutions/git-universe
+J'ai publié GitUniverse, une page open source qui enseigne Git sur un graphe de commits vivant : commit, branche, fusion (avec marqueurs de conflit), rebase et reset, et on voit le graphe bouger à chaque étape. En ligne : https://evo-dev-solutions.github.io/git-universe/ Code : https://github.com/evo-dev-solutions/git-universe
 
 ## Talking points
 
